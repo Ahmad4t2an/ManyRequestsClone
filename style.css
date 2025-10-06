@@ -1,0 +1,137 @@
+/* Base CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+}
+
+/* Navbar styles */
+.nav-wrap {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 50;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 600;
+  color: #111827;
+  text-decoration: none;
+}
+
+.logo .accent {
+  color: #7C4DFF;
+}
+
+.menu {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.menu a {
+  font-weight: 600;
+  color: #111827;
+  text-decoration: none;
+  padding: 12px 0;
+}
+
+.has-dd {
+  position: relative;
+}
+
+.dropdown {
+  list-style: none;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 8px;
+  min-width: 220px;
+}
+
+.has-dd:hover .dropdown {
+  display: block;
+}
+
+.has-dd .arrow {
+  font-size: 10px;
+}
+
+.dropdown li {
+  padding: 8px 12px;
+}
+
+.dropdown li a {
+  display: block;
+  color: #111827;
+  text-decoration: none;
+}
+
+.dropdown li a:hover {
+  background-color: #F9FAFB;
+  border-radius: 8px;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn.outline {
+  border: 1px solid #E5E7EB;
+  color: #111827;
+}
+
+.btn.solid {
+  background-color: #7C4DFF;
+  color: #fff;
+}
+
+/* For mobile view, move buttons and menu items */
+@media (max-width: 1024px) {
+  .menu {
+    display: none;
+  }
+
+  .hamburger {
+    display: inline-flex;
+  }
+
+  .actions {
+    display: none;
+  }
+}
